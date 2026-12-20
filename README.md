@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm NeoLabs62
 
-<!--
-**NeoLabs62/NeoLabs62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here for the commits. Technical writer.
 
-Here are some ideas to get you started:
+> Hi there! Database engineer — Ruby — conversational Dutch — open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 💬 Ask me about automation
+- 🌱 Learning Serbian and Greek
+- 📍 Based in Toronto, ON, Canada
+
+### Daily drivers
+
+- C#, Python, Go & Rust, Python, Perl, JavaScript & Node.js
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
